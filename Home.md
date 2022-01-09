@@ -6,7 +6,7 @@ in each case there are different number of agents and Pokémon's, and the algori
 
 # Scores
 Case | Grade | Moves
------ | -----------
+----- | ---- | -----
 0 | 147 | 300
 1 | 455 | 599
 2 | 249 | 299
